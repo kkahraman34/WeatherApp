@@ -1,6 +1,6 @@
 # WeatherApp
 
-PyQt5 ile yazilmis masaustu hava durumu uygulamasi. Sehir arar, OpenWeatherMap'ten anlik hava durumunu getirir ve Carto harita altligi uzerinde gosterir.
+PyQt5 ile yazılmış masaüstü hava durumu uygulaması. Şehir arar, OpenWeatherMap'ten anlık hava durumunu getirir ve Carto harita altlığı üzerinde gösterir.
 
 ## Kurulum
 
@@ -10,21 +10,21 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-## API anahtarlari
+## API anahtarlar
 
-Iki anahtar gerekir:
+İki anahtar gerekir:
 
-- [OpenWeatherMap](https://openweathermap.org/api) API anahtari
-- [Carto](https://carto.com/) harita anahtari
+- [OpenWeatherMap](https://openweathermap.org/api) API anahtarı
+- [Carto](https://carto.com/) harita anahtarı
 
-Anahtarlari ortam degiskeni olarak tanimlayin (`.env.example` dosyasina bakin):
+Anahtarları ortam değişkeni olarak tanımlayın (`.env.example` dosyasına bakın):
 
 ```bash
 export OPENWEATHER_API_KEY="..."
 export CARTO_API_KEY="..."
 ```
 
-## Calistirma
+## Çalıştırma
 
 ```bash
 python3 main.py
